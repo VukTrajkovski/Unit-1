@@ -10,12 +10,12 @@ const resetButton = document.querySelector('.reset');
 const backImageSrc = ''; 
 
 const frontImages = [
-  './pictures/Screenshotone.png',
-  './pictures/Screenshottwo.png',
-  './pictures/Screenshotthree.png',
-  './pictures/Screenshotfour.png',
-  './pictures/Screenshotfive.png',
-  './pictures/Screenshotsix.png'
+  './pictures/screenshotone.png',
+  './pictures/screenshottwo.png',
+  './pictures/screenshotthree.png',
+  './pictures/screenshotfour.png',
+  './pictures/screenshotfive.png',
+  './pictures/screenshotsix.png'
 ];
 
 let gameImages = [];
