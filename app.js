@@ -17,6 +17,7 @@ const frontImages = [
   './pictures/screenshotfive.png',
   './pictures/screenshotsix.png'
 ];
+//Game State Variables
 
 let gameImages = [];
 let flippedCards = [];
@@ -82,6 +83,8 @@ function createCard(imageSrc, index) {
 
 function onCardClick(e) {
   const card = e.currentTarget;
+
+  
 
   if (card.classList.contains('flipped') || flippedCards.length === 2) return;
 
