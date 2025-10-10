@@ -4,6 +4,9 @@ Breaking Bad Memory Game 🧠
 
 Welcome to the BrBa Memory Game — a memory-matching game inspired by the legendary TV series Breaking Bad. Flip cards, match pairs, and beat the clock!
 
+
+
+
 🎮 Features
 
 ⌛ 60-second countdown timer to keep the pressure on.
@@ -18,6 +21,9 @@ Welcome to the BrBa Memory Game — a memory-matching game inspired by the legen
 
 📚 Fun facts about Breaking Bad displayed on the page.
 
+
+
+
 🧰 Technologies Used
 
 This project was built using:
@@ -28,12 +34,19 @@ CSS – for styling, animations, and layout.
 
 JavaScript – for game logic, interactivity, and dynamic updates.
 
+
+
+
+
 📁 Project Structure
 📦 memory-game/
 ├── index.html          # Main HTML file
 ├── style.css           # Styling and animations
 ├── app.js              # Game logic and behavior
 └── /pictures           # Screenshot images used as card faces
+
+
+
 
 🕹️ How to Play
 
@@ -48,6 +61,8 @@ JavaScript – for game logic, interactivity, and dynamic updates.
 -Match all pairs before time runs out to win!
 
 -Press Reset to play again.
+
+
 
 ![screenshot](https://i.imgur.com/uvIU7mO.jpeg)
 https://vuktrajkovski.github.io/Unit-1/
